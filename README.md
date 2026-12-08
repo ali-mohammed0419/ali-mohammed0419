@@ -25,7 +25,7 @@ FPGA/ASIC-oriented RTL, computer architecture, embedded systems, hardware/softwa
 
 ### Courses
 
-- CS 374 Algorithms, CS 411 Database Systems, CS 412 Data Mining, CS 424 Real-Time Systems, ECE 422 Computer Security I
+- CS 374 Algorithms, CS 411 Database Systems, CS 412 Data Mining, CS 424 Real-Time Systems, CS 461 Computer Security I, PHYS 370 Quantum Information & Computing
 
 ### Languages & Collaboration
 
